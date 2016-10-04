@@ -25,6 +25,10 @@
 | CRISPR | CRISPRi | http://qi.ucsf.edu/CRISPR_transcription |
 | CRISPR | CRISPRscreen | http://slave03.molbiol.ox.ac.uk/CRISPR/cgi-bin/CRISPR.cgi |
 | CRISPR | CRISPR-PLANT | http://www.genome.arizona.edu/crispr/ |
+| CRISPR | CRISPy-web | http://crispy.secondarymetabolites.org/ |
+| CRISPR | CCTop | http://crispr.cos.uni-heidelberg.de/ |
+| CRISPR | GT-Scan | http://gt-scan.csiro.au/ |
+| CRISPR | GT-Scan2 | https://github.com/BauerLab/GT-Scan2 |
 | TALEN | TAL Effector Nucleotide Targeter 2.0 | https://tale-nt.cac.cornell.edu/ |
 | TALEN | E-TALEN | http://www.e-talen.org/E-TALEN/ |
 | TALEN | TALEN designer | http://www.talen-design.de/ |
