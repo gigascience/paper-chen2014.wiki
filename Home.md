@@ -25,6 +25,7 @@
 | CRISPR | CRISPRi | http://qi.ucsf.edu/CRISPR_transcription |
 | CRISPR | CRISPRscreen | http://slave03.molbiol.ox.ac.uk/CRISPR/cgi-bin/CRISPR.cgi |
 | CRISPR | CRISPR-PLANT | http://www.genome.arizona.edu/crispr/ |
+| CRISPR | CRISPR-RGEN Tools | http://www.rgenome.net/ |
 | CRISPR | CRISPy-web | http://crispy.secondarymetabolites.org/ |
 | CRISPR | CCTop | http://crispr.cos.uni-heidelberg.de/ |
 | CRISPR | GT-Scan | http://gt-scan.csiro.au/ |
