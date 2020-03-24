@@ -69,6 +69,7 @@
 | CRISPR | http://www.sigmaaldrich.com/ | USA |
 | CRISPR | http://www.systembio.com/ | USA |
 | CRISPR | http://www.blueheronbio.com/Services/Genome-Editing.aspx | USA |
+| CRISPR | https://www.twistbioscience.com/products/oligopools | USA |
 | TALEN | http://www.bioon.com.cn/server/Show_product.asp?id=8713 | China |
 | TALEN | http://www.v-solid.com/service/TALE-TALEN-TALEA.aspx | China |
 | TALEN | http://www.biomart.cn/infosupply/9979783.htm | China |
