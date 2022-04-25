@@ -30,6 +30,7 @@
 | CRISPR | CCTop | http://crispr.cos.uni-heidelberg.de/ |
 | CRISPR | GT-Scan | http://gt-scan.csiro.au/ |
 | CRISPR | GT-Scan2 | https://github.com/BauerLab/GT-Scan2 |
+| CRISPR | GuideMaker | https://guidemaker.org/ |
 | TALEN | TAL Effector Nucleotide Targeter 2.0 | https://tale-nt.cac.cornell.edu/ |
 | TALEN | E-TALEN | http://www.e-talen.org/E-TALEN/ |
 | TALEN | TALEN designer | http://www.talen-design.de/ |
@@ -116,3 +117,5 @@
 | sorghum | OsSWEET14 |  CRISPR, TALEN |
 | wheat | TaMLO |  CRISPR, TALEN |
 | arabidopsis | BRI1 |  CRISPR, TALEN |
+
+See also: https://github.com/davidliwei/awesome-CRISPR
